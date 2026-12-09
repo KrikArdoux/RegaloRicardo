@@ -1,0 +1,8 @@
+REGALO DE RICARDO PARA EMIR
+Extrae todo el ZIP. En Android Studio (Ladybug o posterior) abre la carpeta RegaloDeRicardo que contiene settings.gradle.kts. Usa el JDK integrado (17 o 21). La primera sincronización requiere Internet y Android SDK Platform 35. Selecciona un teléfono virtual API 24 o superior y pulsa Run.
+Acepta la etiqueta. En el emulador abre … > Extended controls > Virtual sensors > Device Pose. Alterna movimientos rápidos en Move/posición para producir aceleraciones repetidas. Un giro lento puede mantener el indicador en cero. Comprueba que sube al agitar, empieza a bajar tras una pausa de 1.5 s y revela la sorpresa al 100 %. Vuelve a envolver para repetir.
+RECURSOS en app/src/main/res/
+raw/sonido_agitando.wav
+raw/sonido_apertura.wav
+drawable/sorpresa_regalo.png
+También puedes usar MP3 o JPG. Conserva el nombre antes del punto, usa la extensión real y elimina el ejemplo si la extensión cambia.
